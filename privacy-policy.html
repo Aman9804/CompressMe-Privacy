@@ -3,84 +3,367 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy - Compress Me</title>
+  <meta name="description" content="Privacy Policy for Photo Compressor - No Ads (formerly Compress Me) — an offline image compression app that collects no personal data.">
+  <meta name="color-scheme" content="light dark">
+  <title>Privacy Policy — Photo Compressor - No Ads</title>
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 720px; margin: 0 auto; padding: 24px; line-height: 1.6; color: #0d1117; background: #ffffff; }
-    h1 { color: #0d1117; border-bottom: 2px solid #6366f1; padding-bottom: 12px; }
-    h2 { color: #3730a3; margin-top: 32px; }
-    .updated { color: #6b7280; font-size: 0.9em; }
-    .card { background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 8px; padding: 16px; margin: 16px 0; }
-    footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid #e5e7eb; color: #6b7280; font-size: 0.85em; }
+    :root {
+      --bg: #ffffff;
+      --fg: #1a1f26;
+      --muted: #6b7280;
+      --accent: #4f46e5;
+      --accent-soft: #eef2ff;
+      --card-bg: #f8fafc;
+      --border: #e5e7eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1117;
+        --fg: #e6edf3;
+        --muted: #9ba3ae;
+        --accent: #a5b4fc;
+        --accent-soft: #1c2333;
+        --card-bg: #161b22;
+        --border: #2a3038;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0 auto;
+      padding: 32px 20px 56px;
+      max-width: 760px;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-text-size-adjust: 100%;
+    }
+    header { margin-bottom: 8px; }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 2rem;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+    h2 {
+      margin: 36px 0 10px;
+      font-size: 1.15rem;
+      line-height: 1.3;
+      color: var(--accent);
+    }
+    h3 { margin: 22px 0 8px; font-size: 1rem; }
+    p { margin: 0 0 12px; }
+    ul { margin: 0 0 14px; padding-left: 22px; }
+    li { margin-bottom: 6px; }
+    .subtitle { margin: 0 0 4px; font-size: 1.05rem; color: var(--muted); }
+    .updated { margin: 0 0 24px; font-size: 0.85rem; color: var(--muted); }
+    .summary {
+      margin: 0 0 8px;
+      padding: 18px 20px;
+      background: var(--accent-soft);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 10px;
+    }
+    .summary strong { color: var(--fg); }
+    .summary ul { margin: 10px 0 0; }
+    a { color: var(--accent); text-underline-offset: 2px; }
+    a:hover { text-decoration-thickness: 2px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0 18px;
+      font-size: 0.95rem;
+    }
+    caption {
+      caption-side: bottom;
+      padding-top: 8px;
+      font-size: 0.8rem;
+      color: var(--muted);
+      text-align: left;
+    }
+    th, td { padding: 10px 12px; border: 1px solid var(--border); text-align: left; vertical-align: top; }
+    th { background: var(--card-bg); font-weight: 600; }
+    .note {
+      padding: 14px 16px;
+      margin: 18px 0;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-size: 0.95rem;
+    }
+    .note p:last-child { margin-bottom: 0; }
+    footer {
+      margin-top: 44px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+    footer p { margin: 0; }
+    @media (max-width: 480px) {
+      body { padding: 24px 16px 40px; }
+      h1 { font-size: 1.6rem; }
+      table { font-size: 0.9rem; }
+    }
   </style>
 </head>
 <body>
-  <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: August 3, 2026</p>
+  <header>
+    <h1>Privacy Policy</h1>
+    <p class="subtitle">Photo Compressor - No Ads — offline image compression for Android, iOS, and the web</p>
+    <p class="subtitle">A NoAdsApp project undertaken by Xynes Studio LLP</p>
+    <p class="updated">Last updated: December 17, 2026 &middot; Effective: December 17, 2026</p>
+  </header>
 
-  <div class="card">
-    <strong>TL;DR:</strong> Compress Me is a fully offline image compression app.
-    It collects <strong>no personal data</strong>, <strong>no usage statistics</strong>,
-    and <strong>no analytics</strong>. Your images never leave your device.
+  <div class="summary">
+    <strong>The short version.</strong> Photo Compressor - No Ads compresses your images entirely on
+    your own device. We do not collect, store on servers, or transmit your photos,
+    your personal information, or your usage activity. There are no ads, no analytics,
+    and no trackers.
+    <ul>
+      <li>No account, sign-in, or personal details required.</li>
+      <li>No images or files are uploaded to us or anyone else.</li>
+      <li>No analytics, advertising, crash-reporting, or tracking SDKs.</li>
+      <li>No permissions beyond the system photo picker you invoke yourself.</li>
+    </ul>
   </div>
 
-  <h2>1. No Data Collection</h2>
   <p>
-    Compress Me is designed to be 100% private. The app does not collect, store,
-    transmit, or share any personal information, usage data, or analytics.
-    There are no advertisements, no trackers, and no third-party SDKs that
-    collect data.
+    This privacy policy ("Policy") explains how Photo Compressor - No Ads (the "app", formerly Compress Me) handles
+    information when you install and use it on Android, iOS, the web, or desktop.
+    Photo Compressor - No Ads is developed and published under the <strong>NoAdsApp</strong> name,
+    a project undertaken by <strong>Xynes Studio LLP</strong> ("Xynes"). In this
+    Policy, "we", "us", and "our" mean Xynes Studio LLP in its capacity as the
+    operator of NoAdsApp and of Photo Compressor - No Ads. Where data-protection law refers to a
+    "data controller" (or, under India's DPDP Act, a "data fiduciary"), Xynes is that
+    for anything done in connection with the app; as explained below, that set is
+    empty in practice. This Policy applies to the app itself and to this policy page.
+    By using the app you agree to the practices described here. If you do not agree,
+    please do not use the app.
   </p>
 
-  <h2>2. Images Stay On-Device</h2>
+  <h2>1. Information we do not collect</h2>
   <p>
-    All image compression is performed locally on your device using a native
-    compression engine. Your photos are never uploaded to any server, cloud
-    service, or third party. Once you select images, they are processed entirely
-    on your phone.
-  </p>
-
-  <h2>3. No Internet Required</h2>
-  <p>
-    Compress Me works fully offline. No internet connection is required or used
-    for the app's core functionality.
-  </p>
-
-  <h2>4. Local Storage Only</h2>
-  <p>
-    The only data stored is your compression history and theme preference,
-    saved locally on your device. This data never leaves your device and can
-    be cleared at any time by clearing the app's data or storage.
-  </p>
-
-  <h2>5. Permissions</h2>
-  <p>
-    The app requests only the permissions necessary to function:
+    Photo Compressor - No Ads is designed so that there is nothing for us to collect. Specifically,
+    we do <strong>not</strong> collect or receive:
   </p>
   <ul>
-    <li><strong>Photo picker access</strong> — used solely so you can select images to compress. The native Android photo picker is used for maximum privacy and security.</li>
+    <li><strong>Photos or files.</strong> Images you select are read and compressed on your device and are never uploaded anywhere. All compression runs in a local engine compiled into the app.</li>
+    <li><strong>Personal data.</strong> No name, email address, phone number, postal address, account, or profile.</li>
+    <li><strong>Device and technical identifiers.</strong> No advertising ID, IMEI, MAC address, serial number, or device fingerprint.</li>
+    <li><strong>Usage and analytics data.</strong> No screens viewed, buttons tapped, session durations, or feature counts. The app contains no analytics or telemetry libraries.</li>
+    <li><strong>Precise or approximate location.</strong> We never request location permission or infer location.</li>
+    <li><strong>Contacts, call logs, SMS, calendar, microphone, or camera data.</strong> The app requests none of these.</li>
+    <li><strong>Crash logs.</strong> We do not operate a crash-reporting service for the app.</li>
+  </ul>
+  <p>
+    Because we collect no personal data, we have nothing to sell, rent, share, or
+    otherwise disclose to third parties, and we do not do so.
+  </p>
+
+  <h2>2. How your images are handled</h2>
+  <p>
+    Every step of the process happens locally:
+  </p>
+  <ul>
+    <li>You choose images through the platform's own picker (the Android system photo picker, the iOS document/photo picker, or your browser's file chooser). You see and approve exactly which photos are handed to the app; it cannot browse your photo library on its own.</li>
+    <li>The selected images are decoded, resized, and re-encoded by the compression engine on your device.</li>
+    <li>Compressed results are written only to a location you choose — your device's Downloads/Photos location or a browser download. The app does not access these files afterwards.</li>
+  </ul>
+  <p>
+    We have no server that receives images, so no image data reaches us, and no copy
+    of your images exists anywhere but on your own device.
+  </p>
+
+  <h2 id="local-data">3. Data stored locally on your device</h2>
+  <p>
+    To make the app pleasant to use, a small amount of non-personal data is saved
+    locally. It stays on your device and is never transmitted:
+  </p>
+  <table>
+    <thead>
+      <tr>
+        <th scope="col">What is stored</th>
+        <th scope="col">Why</th>
+        <th scope="col">Where it lives</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Conversion history (file name, original and compressed size, format, quality level, timestamp)</td>
+        <td>So the History screen can list what you compressed and let you re-download a result</td>
+        <td>Web: your browser's IndexedDB. Android, iOS, desktop: in memory only</td>
+      </tr>
+      <tr>
+        <td>Compressed image output and the original image, as temporary local blobs</td>
+        <td>So download and preview work without re-compressing the file</td>
+        <td>Web: IndexedDB. Android, iOS, desktop: in memory only</td>
+      </tr>
+      <tr>
+        <td>Theme preference (light/dark/system) — a single short value</td>
+        <td>To keep the app looking the way you chose</td>
+        <td>Web: your browser's localStorage. Android: the app's private preferences. iOS and desktop: follows your system appearance, nothing stored</td>
+      </tr>
+    </tbody>
+    <caption>None of this data identifies you, and none of it leaves your device.</caption>
+  </table>
+  <p>
+    On the web, the data above is scoped to this site's origin in your browser's
+    storage and behaves like any website's local storage. On Android, iOS, and
+    desktop the history and image blobs are held in memory only, so they disappear
+    when the app is closed. The theme preference is a plain "light" or "dark" value
+    and is stored only where noted in the table; it contains nothing about you.
+  </p>
+  <p>
+    <strong>Deleting local data.</strong> You can delete individual history entries,
+    or use the clear-history action, from inside the app. You can also delete everything
+    at once:
+  </p>
+  <ul>
+    <li><strong>Web:</strong> clear site data for the app's domain in your browser settings.</li>
+    <li><strong>Android:</strong> Settings &rarr; Apps &rarr; Photo Compressor - No Ads &rarr; Storage &rarr; Clear storage (or uninstall the app).</li>
+    <li><strong>iOS:</strong> delete the app, which removes its local data.</li>
+    <li><strong>Desktop:</strong> remove the app's data directory, or uninstall the app.</li>
+  </ul>
+  <p>
+    Because we hold no copy of anything, there is no data for you to request from us
+    and nothing for us to delete on our end.
+  </p>
+
+  <h2>4. Permissions and why they are needed</h2>
+  <ul>
+    <li><strong>Photo/file selection only, on demand.</strong> The app uses the operating system's photo picker, so it needs no broad storage or photo-library permission. It can only read the specific files you pick, and only for that action. On Android this means no <code>READ_MEDIA_IMAGES</code> or <code>WRITE_EXTERNAL_STORAGE</code> access is requested.</li>
+    <li><strong>Network access (Android).</strong> Android gives every WebView-based app the standard <code>INTERNET</code> permission so the app's own bundled interface can load. Photo Compressor - No Ads does not use it to send your images, history, or usage data anywhere, and all compression works fully offline.</li>
+  </ul>
+  <p>
+    The app does not request camera, microphone, contacts, location, SMS, or
+    accessibility permissions, and does not run in the background.
+  </p>
+
+  <h2>5. Third-party services and links</h2>
+  <p>
+    The app bundles no third-party advertising, analytics, attribution, or
+    crash-reporting SDKs. Two things are worth calling out:
+  </p>
+  <ul>
+    <li>
+      <strong>Optional donation link (Ko-fi).</strong> The Settings screen and a
+      floating heart button open <a href="https://ko-fi.com/noadsapp" rel="noopener noreferrer">ko-fi.com/noadsapp</a>
+      in a new browser tab. The link is entirely optional and shows up only after you
+      tap it. Once you are on Ko-fi, that site's own terms and privacy policy govern
+      what it collects; we never receive your payment details, card number, or Ko-fi
+      account information. The app does not embed Ko-fi tracking or tell Ko-fi anything
+      about your use of the app.
+    </li>
+    <li>
+      <strong>App-store and platform services.</strong> If you installed the app from
+      Google Play, the App Store, or a browser, the store or browser provider may
+      collect install, crash, or purchase information under its own policy. That
+      processing is between you and that provider, not us.
+    </li>
   </ul>
 
-  <h2>6. Children's Privacy</h2>
+  <h2>6. Legal bases (EEA, UK, Switzerland, and India)</h2>
   <p>
-    Compress Me does not collect any personal information from anyone, including
-    children under 13. No data is collected, so no parental consent is needed.
+    Where the GDPR or UK GDPR applies, we process no personal data, so the usual
+    categories of legal basis are not engaged for any processing we carry out. Under
+    India's Digital Personal Data Protection Act, 2023, we likewise process no digital
+    personal data, so no notice-and-consent or legitimate-use basis is relied on.
+    Local history and theme storage on your own device is not a transmission to us and
+    is not used for profiling, advertising, or any automated decision-making. Anyone
+    who contacts us voluntarily (for example by opening a GitHub issue) does so under
+    their own choice, and we use that correspondence only to reply.
   </p>
 
-  <h2>7. Changes to This Policy</h2>
+  <h2>7. Your privacy rights</h2>
   <p>
-    If this privacy policy changes, the updated version will be posted at this URL
-    with a revised "Last updated" date.
+    Privacy laws such as the GDPR, UK GDPR, the Digital Personal Data Protection
+    Act, 2023 (India), CCPA/CPRA, and similar regimes give you rights to access,
+    correct, delete, port, or restrict the processing of your personal data, and to
+    object to processing or opt out of its sale or sharing. We do not collect, sell,
+    share, or retain personal data, so there is no personal data for us to access,
+    correct, delete, or port, and no sale or sharing to opt out of. You can always
+    delete everything the app has stored by following
+    <a href="#local-data">Section 3</a> above.
+  </p>
+  <p>
+    <strong>Do Not Track / Global Privacy Control.</strong> The app has no tracking to
+    disable. It does not respond to DNT or GPC signals on this static policy page
+    because the page runs no analytics, cookies, or scripts at all.
   </p>
 
-  <h2>8. Contact</h2>
+  <h2>8. Cookies and similar technologies</h2>
   <p>
-    If you have any questions about this privacy policy, please contact the
-    developer through the GitHub repository:
-    <a href="https://github.com/Aman9804/CompressMe">https://github.com/Aman9804/CompressMe</a>
+    The app sets no cookies and this policy page uses no cookies, no pixels, no
+    scripts, and no external fonts or CDN resources. Everything is served from the
+    same origin as plain HTML and CSS.
+  </p>
+
+  <h2>9. Children's privacy</h2>
+  <p>
+    Photo Compressor - No Ads is safe for all ages and is not directed at children in a way that
+    changes any of the above: it collects no personal data from anyone, including
+    children under 13 (or the applicable age of digital consent). If you believe a
+    child's personal data has somehow reached us, contact us and we will remove it.
+  </p>
+
+  <h2>10. Data security</h2>
+  <p>
+    Because images and history never leave your device, the main safeguard is that
+    there is no transmission to intercept and no server to breach. Data saved locally
+    is protected by your device's own security — screen lock, encryption, and app
+    sandboxing — so we recommend keeping your device's OS up to date and using a
+    device passcode. No system is perfectly secure, but we keep the app's design
+    small and auditable for exactly this reason.
+  </p>
+
+  <h2>11. International data transfers</h2>
+  <p>
+    We do not transfer personal data across borders because we do not collect or
+    receive any. If you choose to visit the optional Ko-fi link, your interaction with
+    that service is governed by its own transfer practices.
+  </p>
+
+  <h2>12. Changes to this policy</h2>
+  <p>
+    If the app's behavior changes in a way that affects privacy — for example, if a
+    future version adds an optional online feature — this policy will be updated
+    before that version ships, the "Last updated" date above will change, and the
+    change will be described in the app's release notes. We encourage you to review
+    this page occasionally. Continuing to use the app after an update means you
+    accept the revised policy.
+  </p>
+
+  <div class="note">
+    <p>
+      <strong>Summary of what a change would look like.</strong> Any new data practice
+      would require your clear notice first; the app will never start uploading your
+      images silently.
+    </p>
+  </div>
+
+  <h2>13. Contact us</h2>
+  <p>
+    Questions, concerns, or requests about this policy or the app's privacy practices
+    are welcome:
+  </p>
+  <ul>
+    <li><strong>App:</strong> Photo Compressor - No Ads (formerly Compress Me), for Android, iOS, web, and desktop.</li>
+    <li><strong>Brand:</strong> NoAdsApp.</li>
+    <li><strong>Project undertaken by / operator:</strong> Xynes Studio LLP.</li>
+    <li><strong>GitHub:</strong> <a href="https://github.com/Aman9804/CompressMe" rel="noopener noreferrer">github.com/Aman9804/CompressMe</a> — open an issue for a written record, or use the repository's contact details.</li>
+  </ul>
+  <p>
+    We aim to respond to privacy questions within a reasonable time. Because we keep
+    no personal data, most requests can only be answered with "we hold nothing about
+    you" — which is the outcome we designed for.
   </p>
 
   <footer>
-    <p>Compress Me &middot; NoAdsApp &middot; Committed to your privacy.</p>
+    <p>Photo Compressor - No Ads &middot; NoAdsApp, a project undertaken by Xynes Studio LLP &middot; No accounts, no ads, no tracking, no uploads.</p>
+    <p>This policy applies to the Photo Compressor - No Ads app for Android, iOS, web, and desktop.</p>
   </footer>
 </body>
 </html>
